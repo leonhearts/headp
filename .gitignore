@@ -1,0 +1,33 @@
+# === 機密情報・環境依存設定 ===
+.env
+.env.*
+config.yaml
+
+# === 出力ファイル（自動生成） ===
+output/*
+!output/.gitkeep
+*.csv
+*.xlsx
+~$*
+
+# === リサーチデータ（自動生成） ===
+research-data/*
+!research-data/.gitkeep
+
+# === ログ・一時ファイル ===
+logs/*
+!logs/.gitkeep
+*.log
+*.tmp
+.tmp-*
+debug-*
+error-*.png
+
+# === Node.js ===
+node_modules/
+package-lock.json
+
+# === OS ===
+Thumbs.db
+Desktop.ini
+.DS_Store

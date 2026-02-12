@@ -1,0 +1,77 @@
+# ============================================
+# research_promarkter - 環境設定ファイル（テンプレート）
+# ============================================
+# このファイルをコピーして config.yaml を作成してください。
+#   cp config.yaml.template config.yaml
+# config.yaml は .gitignore で管理外になっています。
+# ============================================
+
+# --- ブラウザ設定 ---
+browser:
+  # Chrome Canaryの実行ファイルパス
+  exe: "C:\\Users\\YOUR_USER\\AppData\\Local\\Google\\Chrome SxS\\Application\\chrome.exe"
+
+  # Googleプロファイル（ログイン状態を保持）
+  profile: "C:\\Users\\YOUR_USER\\Desktop\\antigravity_profile\\research-profile-1"
+
+  # CDP（Chrome DevTools Protocol）ポート
+  # 他プロジェクトとの重複を避けること
+  port: 9888
+
+# --- 出力設定 ---
+output:
+  # 出力ディレクトリ（プロジェクトルートからの相対パス）
+  dir: "output"
+
+  # リサーチデータ保存先
+  research_dir: "research-data"
+
+# --- タイムアウト設定 ---
+timeout:
+  # ページ読み込みタイムアウト（ミリ秒）
+  page: 60000
+
+  # スクレイピング全体のタイムアウト（ミリ秒）
+  scrape: 300000
+
+# --- タイミング設定 ---
+timing:
+  # 操作間の短い待機（ミリ秒）
+  wait_short: 500
+  # 操作間の中程度の待機（ミリ秒）
+  wait_medium: 1500
+  # 操作間の長い待機（ミリ秒）
+  wait_long: 3000
+  # ページ読み込み待機（ミリ秒）
+  wait_page_load: 5000
+  # リクエスト間のランダム待機（ミリ秒）[min, max]
+  random_delay_min: 2000
+  random_delay_max: 5000
+
+# --- リサーチ設定 ---
+research:
+  # 検索結果の最大取得件数
+  max_results: 30
+  # 商品比較の最大件数
+  max_items: 50
+  # テキスト収集の最大文字数
+  max_chars: 30000
+
+# --- ログ設定 ---
+logging:
+  # ログディレクトリ（プロジェクトルートからの相対パス）
+  dir: "logs"
+  # ログファイル命名パターン
+  pattern: "{date}_{task}.log"
+
+# --- 全プロジェクトのポートマッピング（重複防止用） ---
+port_map:
+  shopee_research: 3333   # shopee-research-profile
+  sora: 9222               # remotion-profile
+  veo3: 9333               # auto_world
+  veo3_asmr: 9444          # youtube_asmrworld
+  wantedly_post: 9555      # wantedly_daily_post
+  note_blog_seo: 9556      # note-profile-1
+  ideal_soumu_n8n: 9666    # n8n-section-profile
+  sns_like: 9777           # sns_like
+  research_promarkter: 9888 # research-profile-1 ← このプロジェクト
