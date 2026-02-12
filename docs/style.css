@@ -1,0 +1,618 @@
+/* ========================================
+   スマホファースト CSS — ヘッドフォン比較レポート
+   ベース: 〜480px → md: 768px → lg: 1024px
+   ======================================== */
+
+:root {
+    --bg: #0d0f14;
+    --s1: #151820;
+    --s2: #1c2030;
+    --bd: #262c40;
+    --tx: #e4e6f0;
+    --t2: #8b90a8;
+    --ac: #6c7bff;
+    --ac2: #4dd0e1;
+    --gd: #ffd54f;
+    --sv: #b0bec5;
+    --bz: #d4915e;
+    --gn: #66bb6a;
+    --og: #ffa726;
+    --rd: #ef5350;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%
+}
+
+body {
+    font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--tx);
+    line-height: 1.65;
+    padding: 16px;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto
+}
+
+/* ======= Header ======= */
+.hdr {
+    text-align: center;
+    padding: 32px 0 20px
+}
+
+.hdr h1 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--ac), var(--ac2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.sub {
+    font-size: .92rem;
+    font-weight: 600;
+    margin: 4px 0
+}
+
+.meta {
+    color: var(--t2);
+    font-size: .78rem
+}
+
+/* Tabs (横スクロール) */
+.tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 16px 0 6px;
+    scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar {
+    display: none
+}
+
+.tabs a {
+    flex-shrink: 0;
+    color: var(--t2);
+    text-decoration: none;
+    font-size: .78rem;
+    font-weight: 600;
+    padding: 7px 14px;
+    border: 1px solid var(--bd);
+    border-radius: 20px;
+    white-space: nowrap;
+    transition: all .2s;
+}
+
+.tabs a:hover,
+.tabs a:active {
+    color: var(--ac2);
+    border-color: var(--ac2);
+    background: rgba(77, 208, 225, .08)
+}
+
+/* ======= TOP3 ======= */
+.top3 {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 32px
+}
+
+.top-card {
+    background: var(--s1);
+    border-radius: 14px;
+    padding: 20px 18px;
+    border: 1px solid var(--bd);
+    position: relative;
+    transition: transform .15s;
+}
+
+.top-card:active {
+    transform: scale(.98)
+}
+
+.r1 {
+    border-color: var(--gd)
+}
+
+.r2 {
+    border-color: var(--sv)
+}
+
+.r3 {
+    border-color: var(--bz)
+}
+
+.badge {
+    position: absolute;
+    top: -10px;
+    left: 16px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: .82rem;
+}
+
+.b-gold {
+    background: var(--gd);
+    color: #111
+}
+
+.b-silver {
+    background: var(--sv);
+    color: #111
+}
+
+.b-bronze {
+    background: var(--bz);
+    color: #fff
+}
+
+.top-card h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 4px 0 2px
+}
+
+.tp {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--ac2);
+    margin: 4px 0
+}
+
+.td {
+    font-size: .78rem;
+    color: var(--t2);
+    line-height: 1.4
+}
+
+/* Tags */
+.tag {
+    font-size: .68rem;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 4px
+}
+
+.t-wired {
+    background: rgba(124, 77, 255, .15);
+    color: #b39dff
+}
+
+.t-bt {
+    background: rgba(0, 188, 212, .15);
+    color: #4dd0e1
+}
+
+.t-sp {
+    background: rgba(255, 112, 67, .15);
+    color: #ff8a65
+}
+
+/* ======= Links ======= */
+.links {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+
+.links a {
+    font-size: .76rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all .15s;
+}
+
+.links a:nth-child(1) {
+    background: #ff9900;
+    color: #111
+}
+
+/* Amazon */
+.links a:nth-child(2) {
+    background: #bf0000;
+    color: #fff
+}
+
+/* 楽天 */
+.links a:nth-child(3) {
+    background: var(--s2);
+    color: var(--ac2);
+    border: 1px solid var(--bd)
+}
+
+/* 価格.com */
+.links a:active {
+    transform: scale(.95);
+    opacity: .8
+}
+
+/* ======= Section Heading ======= */
+.sh {
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding: 14px 0 10px;
+    margin-top: 32px;
+    border-bottom: 2px solid var(--bd);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cnt {
+    font-size: .72rem;
+    color: var(--t2);
+    background: var(--s2);
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500
+}
+
+/* ======= Ranking ======= */
+.rank-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 16px 0 28px
+}
+
+.rk {
+    background: var(--s1);
+    border: 1px solid var(--bd);
+    border-radius: 12px;
+    padding: 16px
+}
+
+.rk h3 {
+    font-size: .88rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--bd)
+}
+
+.rk ol {
+    list-style: none;
+    counter-reset: rn
+}
+
+.rk li {
+    counter-increment: rn;
+    padding: 8px 0 8px 28px;
+    position: relative;
+    font-size: .82rem;
+    border-bottom: 1px solid rgba(38, 44, 64, .5);
+}
+
+.rk li:last-child {
+    border-bottom: none
+}
+
+.rk li::before {
+    content: counter(rn);
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: .7rem;
+}
+
+.rk li:nth-child(1)::before {
+    background: var(--gd);
+    color: #111
+}
+
+.rk li:nth-child(2)::before {
+    background: var(--sv);
+    color: #111
+}
+
+.rk li:nth-child(3)::before {
+    background: var(--bz);
+    color: #fff
+}
+
+.rk b {
+    font-size: .84rem
+}
+
+.rk em {
+    float: right;
+    color: var(--ac2);
+    font-weight: 700;
+    font-size: .78rem;
+    font-style: normal
+}
+
+.rk em.sc {
+    color: var(--gd)
+}
+
+.rk small {
+    color: var(--t2);
+    font-size: .74rem
+}
+
+/* ======= Product Cards ======= */
+.card {
+    background: var(--s1);
+    border: 1px solid var(--bd);
+    border-radius: 14px;
+    padding: 18px;
+    margin: 12px 0;
+    transition: transform .15s;
+}
+
+.card:active {
+    transform: scale(.99)
+}
+
+.card.ft {
+    border-color: var(--gd);
+    box-shadow: 0 0 16px rgba(255, 213, 79, .06)
+}
+
+.ch {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 4px
+}
+
+.ch h3 {
+    font-size: .95rem;
+    font-weight: 700
+}
+
+.og {
+    font-size: .76rem;
+    color: var(--t2)
+}
+
+.cp {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--ac2);
+    margin: 6px 0
+}
+
+/* Spec Grid */
+.sg {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px
+}
+
+.sg span {
+    font-size: .72rem;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: var(--s2);
+    color: var(--t2);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* Reason */
+.cr {
+    font-size: .82rem;
+    color: var(--t2);
+    line-height: 1.6;
+    background: var(--s2);
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.cr b {
+    color: var(--tx)
+}
+
+/* Review */
+.rv {
+    background: rgba(108, 123, 255, .05);
+    border: 1px solid rgba(108, 123, 255, .12);
+    border-radius: 10px;
+    padding: 12px;
+    font-size: .78rem;
+    line-height: 1.6;
+}
+
+.rg {
+    color: var(--t2);
+    margin-bottom: 6px
+}
+
+.rg::before {
+    content: '';
+    display: inline
+}
+
+.rb {
+    color: var(--t2)
+}
+
+.rg b,
+.rg strong {
+    color: var(--gn)
+}
+
+.rb b,
+.rb strong {
+    color: var(--og)
+}
+
+/* ======= Scene ======= */
+.scenes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 16px 0 32px
+}
+
+.sc {
+    background: var(--s1);
+    border: 1px solid var(--bd);
+    border-radius: 10px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    transition: transform .15s;
+}
+
+.sc:active {
+    transform: scale(.98)
+}
+
+.sl {
+    font-size: .78rem;
+    color: var(--t2)
+}
+
+.sp {
+    font-size: .9rem;
+    font-weight: 700;
+    color: var(--ac2)
+}
+
+.sw {
+    font-size: .72rem;
+    color: var(--t2)
+}
+
+/* ======= Footer ======= */
+.ft-bar {
+    text-align: center;
+    padding: 24px 0;
+    color: var(--t2);
+    font-size: .72rem;
+    border-top: 1px solid var(--bd);
+    margin-top: 16px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   md: 768px+ — タブレット
+   ======================================== */
+@media(min-width:768px) {
+    body {
+        padding: 24px;
+        font-size: 15px
+    }
+
+    .hdr h1 {
+        font-size: 2rem
+    }
+
+    .top3 {
+        flex-direction: row;
+        gap: 16px
+    }
+
+    .top-card {
+        flex: 1
+    }
+
+    .rank-wrap {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px
+    }
+
+    .scenes {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px
+    }
+}
+
+/* ========================================
+   lg: 1024px+ — デスクトップ
+   ======================================== */
+@media(min-width:1024px) {
+    body {
+        padding: 40px 24px
+    }
+
+    .hdr h1 {
+        font-size: 2.2rem
+    }
+
+    .rank-wrap {
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    section#wired,
+    section#bt,
+    section#special {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    /* 有線・BT: 2カラム */
+    section#wired .card,
+    section#bt .card {
+        margin: 0
+    }
+
+    section#wired,
+    section#bt {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    section#wired .sh,
+    section#bt .sh,
+    section#special .sh {
+        grid-column: 1/-1
+    }
+
+    .scenes {
+        grid-template-columns: repeat(4, 1fr)
+    }
+
+    .links a:hover {
+        opacity: .85;
+        transform: translateY(-1px)
+    }
+
+    .tabs a:hover {
+        color: var(--ac2);
+        border-color: var(--ac2);
+        background: rgba(77, 208, 225, .08)
+    }
+}
